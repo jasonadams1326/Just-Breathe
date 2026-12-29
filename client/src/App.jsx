@@ -11,7 +11,7 @@ const App = () => {
 
     let Orb;
     if(view==='home'){
-      Orb=<button className='orb home'>Choose an excersise to get started
+      Orb=<button className='orb home'>Choose an exercise to get started
       </button>
     } else if (view==='4-4-4-4'){
       Orb=<button className='orb boxPulse'><div className='box-orb-text'></div></button>
@@ -30,7 +30,7 @@ const App = () => {
               <button className='equal-button' onClick={() => setView('4-4')}>Equal Breathing</button>
               <button className='box-button' onClick={() => setView('4-4-4-4')}>Box Breathing</button>
               <button className='triangle-button' onClick={() => setView('4-4-4')}>Triangle Breathing</button>
-              <button className='stop-button' onClick={() => setView('home')}>Stop Excersise</button>
+              <button className='stop-button' onClick={() => setView('home')}>Stop Exercise</button>
         </nav>
         <Offcanvas show={show} onHide={handleClose}>
           <Offcanvas.Header className="off-header" closeButton>

@@ -1,7 +1,7 @@
 {
   "name": "Just-Breathe",
   "version": "1.0.0",
-  "description": "breathing excercise web app",
+  "description": "breathing exercise web app",
   "main": "index.js",
   "scripts": {
     "build": "webpack",
